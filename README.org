@@ -87,19 +87,20 @@ similar constraints.
 
 * Budget Summary
 
-Full hardware budget: *~3,645 EUR* for a lab serving 120 students.
+Full hardware budget: *~3,630 EUR* for a lab serving 120 students.
 
-| Category              | Cost (EUR) |
-|-----------------------+------------|
-| Server (CPU/MB/RAM)   |    1,190   |
-| Storage (ZFS mirror)  |      610   |
-| Power (UPS/PSU/Strip) |      523   |
-| Networking            |      333   |
-| Peripherals & Cables  |      527   |
-| Audio / Video         |      282   |
-| Local Assembly & Case |      170   |
-|-----------------------+------------|
-| *Total*               |  *3,635*   |
+| Category                               | Cost (EUR) |
+|----------------------------------------+------------|
+| Server (CPU/MB/RAM/cooling)            |      1,071 |
+| Graphics & remote access (KVM, Shelly) |        184 |
+| Storage (ZFS mirror)                   |        610 |
+| Power (UPS/PSU/Strip)                  |        523 |
+| Networking                             |        328 |
+| Peripherals & Cables                   |        523 |
+| Audio / Video                          |        219 |
+| Local Assembly & Case                  |        170 |
+|----------------------------------------+------------|
+| *Total*                                |    *3,628* |
 
 Full breakdown with sourcing notes: [[file:hardware.org]]
 

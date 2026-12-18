@@ -130,7 +130,7 @@ After reboot, verify:
 - [ ] All ZFS pools import automatically (=zpool status=)
 - [ ] All containers start (=nixos-container list=)
 - [ ] WireGuard VPN tunnel re-establishes
-- [ ] IPMI accessible from Germany
+- [ ] JetKVM console reachable from Germany (via WireGuard)
 - [ ] PXE boot of one thin client successful
 
 * Routine Maintenance (Prevention)

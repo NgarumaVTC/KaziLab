@@ -1,6 +1,6 @@
 #+TITLE: KaziLab — Hardware & Bill of Materials
 #+AUTHOR: Axel Ramge
-#+DATE: 2026-05-13
+#+DATE: 2026-12-18
 #+OPTIONS: toc:2
 #+LANGUAGE: en
 
@@ -13,31 +13,33 @@
 |   2 | APC Smart-UPS 750VA (Line-Interactive)              |   1 |     400.00 |  400.00 |
 |   3 | Surge Protector Power Strip (Brennenstuhl/APC)      |   1 |      40.00 |   40.00 |
 |   4 | Seasonic Focus GX 750W ATX 3.1                      |   1 |      83.19 |   83.19 |
-|   5 | ASRock Rack X570D4U                                 |   1 |     377.00 |  377.00 |
-|   6 | AMD Ryzen 9 5950X                                   |   1 |     360.00 |  360.00 |
+|   5 | ASUS ROG Strix B550-A Gaming                        |   1 |     106.00 |  106.00 |
+|   6 | AMD Ryzen 9 5950X                                   |   1 |     338.00 |  338.00 |
 |   7 | Noctua NH-U12S redux CPU Cooler                     |   1 |      54.60 |   54.60 |
 |   8 | Noctua PWM Case Fan (120/140mm)                     |   4 |      20.00 |   80.00 |
-|   9 | UDIMM 32GB DDR4-3200 ECC unbuffered                 |   2 |     190.00 |  380.00 |
+|   9 | UDIMM 32GB DDR4 ECC unbuffered                      |   2 |     246.05 |  492.10 |
 |  10 | Samsung SM883 480GB Datacenter SSD                  |   3 |     110.00 |  330.00 |
 |  11 | Samsung 870 EVO 2TB SATA SSD                        |   2 |     140.00 |  280.00 |
 |  12 | Intel X710-DA2 LAN Adapter (2x SFP+)                |   1 |     173.00 |  173.00 |
 |  13 | 10G SFP+ DAC Cable, Twinax                          |   1 |      15.00 |   15.00 |
-|  14 | Logitech HD Pro C920 Webcam                         |   1 |      49.99 |   49.99 |
-|  15 | Edifier R1280DB Speakers (Pair)                     |   1 |     130.00 |  130.00 |
-|  16 | Cubilux USB to TOSLINK Converter                    |   1 |      20.00 |   20.00 |
-|  17 | Optical Digital Audio Cable (Toslink) 10m           |   1 |      12.00 |   12.00 |
-|  18 | Copper Speaker Cable 2.5 mm² (per meter)            |  18 |       1.50 |   27.00 |
-|  19 | MikroTik hAP ax3 (Existing Stock)                   |   1 |       0.00 |    0.00 |
-|  20 | MikroTik CRS326-24G-2S+RM Switch                    |   1 |     140.00 |  140.00 |
-|  21 | Network Cables (Custom made / Existing Stock)       |  25 |       0.00 |    0.00 |
-|  22 | StarTech 7-Port Industrial USB 3.0 Hub              |   1 |      82.40 |   82.40 |
-|  23 | Logitech K120 Keyboard US Layout                    |  22 |       8.85 |  194.70 |
-|  24 | Logitech B100 Optical Mouse USB                     |  25 |       3.56 |   89.00 |
-|  25 | DisplayPort to HDMI Adapter Cable 1m                |  22 |       6.00 |  132.00 |
-|  26 | Sacrificial USB-A 3.0 Extension Cable (15-30cm)     |   7 |       3.00 |   21.00 |
-|  27 | USB Silicon Dust Caps (Set)                         |   1 |       4.29 |    4.29 |
+|  14 | ASUS GT730-4H-SL-2GD5 (passive, PCIe x1)            |   1 |     100.00 |  100.00 |
+|  15 | JetKVM mini (IP-KVM)                                |   1 |      40.00 |   40.00 |
+|  16 | Shelly Plus Plug UK (smart plug, Wi-Fi)             |   2 |      22.06 |   44.12 |
+|  17 | Logitech HD Pro C920 Webcam                         |   1 |      49.99 |   49.99 |
+|  18 | Edifier R1280DB Speakers (Pair)                     |   1 |     130.00 |  130.00 |
+|  19 | Optical Digital Audio Cable (Toslink) 10m           |   1 |      12.00 |   12.00 |
+|  20 | Copper Speaker Cable 2.5 mm² (per meter)            |  18 |       1.50 |   27.00 |
+|  21 | MikroTik hAP ax3 (Existing Stock)                   |   1 |       0.00 |    0.00 |
+|  22 | MikroTik CRS326-24G-2S+RM Switch                    |   1 |     140.00 |  140.00 |
+|  23 | Network Cables (Custom made / Existing Stock)       |  25 |       0.00 |    0.00 |
+|  24 | StarTech 7-Port Industrial USB 3.0 Hub              |   1 |      82.40 |   82.40 |
+|  25 | Logitech K120 Keyboard US Layout                    |  22 |       8.85 |  194.70 |
+|  26 | Logitech B100 Optical Mouse USB                     |  25 |       3.56 |   89.00 |
+|  27 | DisplayPort to HDMI Adapter Cable 1m                |  22 |       6.00 |  132.00 |
+|  28 | Sacrificial USB-A 3.0 Extension Cable (15-30cm)     |   7 |       3.00 |   21.00 |
+|  29 | USB Silicon Dust Caps (Set)                         |   1 |       4.29 |    4.29 |
 |-----+-----------------------------------------------------+-----+------------+---------|
-|     | *Total (EUR)*                                       |     |            | 3645.17 |
+|     | *Total (EUR)*                                       |     |            | 3628.39 |
 #+TBLFM: $5=$3*$4;%.2f::@>$5=vsum(@2..@-1);%.2f
 
 * Case: ATX Midi-Tower (Local Procurement)
@@ -104,22 +106,90 @@ operates permanently far below thermal stress. 10-year manufacturer warranty.
 ** Alternatives
 Corsair RM750x
 
-* Motherboard: ASRock Rack X570D4U (AMD AM4)
-- *Part Number:* X570D4U
-- *Unit Price:* approx. 377.00 €
+* Motherboard: ASUS ROG Strix B550-A Gaming (AMD AM4)
+- *Part Number:* ROG STRIX B550-A GAMING
+- *Unit Price:* approx. 106.00 € (Geizhals, 2026-12-18)
 - *Quantity:* 1
 
 ** Why this part?
-A dedicated server motherboard with IPMI/BMC enables full out-of-band management.
-Even if NixOS crashes or the machine is powered off, the entire server can be
-diagnosed, hard-reset, or maintained at BIOS level from Germany.
+The strongest CPU voltage regulation in ASUS's AM4 B550 range: 12 × 50 A SiC639
+DrMOS power stages for VCORE (identical to the ROG Strix B550-F and TUF Gaming
+B550-Pro). A 5950X in 65 W Eco-Mode draws only a fraction of that, so the VRM
+runs cool, which is what matters for a 10-year horizon in a hot room. ASUS states
+ECC support for Ryzen CPUs without integrated graphics ("ECC Memory (ECC mode)
+support varies by CPU"). No Wi-Fi, no chipset fan (the X570 boards have one,
+the B550 boards do not), a standard ATX form factor that any shop can replace.
 
-The model without integrated 10G copper (2L2T) was chosen deliberately: 10GBASE-T
-generates significant heat and power draw. Instead, an SFP+ card provides 10G via
-DAC cable — thermally and energetically superior.
+Connectivity relevant for the server:
+- PCIe: 1 × PCIe 4.0 x16 (CPU) for the X710, 1 × PCIe 3.0 x16 (x4, chipset),
+  3 × PCIe 3.0 x1 (chipset), one of which holds the GT 730
+- Storage: 6 × SATA 6 Gb/s (3 × SM883 + 2 × 870 EVO leave one spare),
+  2 × M.2 (PCIe 4.0 x4 CPU / PCIe 3.0 x4 chipset, both also SATA)
+- Network: Intel I225-V 2.5 GbE onboard (management fallback)
+- Audio: optical S/PDIF out on the back panel, which feeds the Edifier speakers
+  directly
+
+** Why not a server board with IPMI?
+The original plan used the ASRock Rack X570D4U with an onboard BMC. By December
+2026 AM4 server boards had become rare (used X570D4U-2L2T ~395 €, B550D4U-2T new
+~540 € or grey imports from China). AM5 boards with BMC exist, but DDR5 ECC UDIMM
+cost about five times as much as DDR4 ECC (~1,340 € per 32 GB). Out-of-band
+access is now covered by an IP-KVM (see below). Powering on a dead machine needs
+someone on site to press the button, guided by phone.
+
+** Known open points
+- ECC must be verified after assembly: =dmesg | grep -i edac= shows the
+  =amd64_edac= driver, and =dmidecode -t memory= reports "Total Width: 72 bits"
+- Bandwidth sharing between M.2_2, the x4 slot and the x1 slots: check the
+  manual before final cabling
+- The board may have a small RGB zone; it can be turned off in the BIOS
 
 ** Alternatives
-ASUS Pro WS X570-ACE (no out-of-band management)
+- ASUS ROG Strix B550-F Gaming (same VRM, RGB on the I/O cover, ~143 €)
+- ASUS TUF Gaming B550-Pro (same VRM, ~220 €, few sellers)
+- ASUS Pro WS X570-ACE (60 A power stages, ECC as a core feature, but chipset fan
+  and ~700 €)
+
+* Graphics: ASUS GT730-4H-SL-2GD5 (passive, PCIe x1)
+- *Part Number:* GT730-4H-SL-2GD5
+- *Unit Price:* approx. 100.00 €
+- *Quantity:* 1
+
+** Why this part?
+The Ryzen 9 5950X has no integrated graphics, and without a BMC the board has no
+video output of its own. A card is needed for the BIOS, the boot console and the
+IP-KVM. A PCIe x1 card keeps the CPU-attached x16 slot free for the X710.
+Passive cooling means no fan to clog with dust. Four HDMI outputs, one of which
+goes to the JetKVM. The open-source =nouveau= driver is sufficient for a text
+console.
+
+Prefer a card with UEFI GOP support. Older x1 cards (GT 605, Matrox G550,
+probably GT 630) only have a legacy VBIOS and need CSM in the board BIOS;
+otherwise the screen stays black until Linux starts. That is an avoidable trap
+when someone on site has to reboot the machine.
+
+** Alternatives
+Fujitsu GeForce GT 630 2 GB PCIe x1 (S26361-D2422, ~35 €, check UEFI support)
+
+* Remote Console: JetKVM mini (IP-KVM)
+- *Unit Price:* approx. 40.00 €
+- *Quantity:* 1
+
+** Why this part?
+Replaces the BMC of a server board. The KVM takes the HDMI signal from the GT 730
+and presents itself to the server as a USB keyboard and mouse. Over WireGuard this
+gives full console access from Germany, including the BIOS setup and the boot
+menu (e.g. to select a recovery USB stick). The open-source firmware fits the
+project's "no vendor lock-in" principle.
+
+What it does not do: power the server on or off. For a hard reset or after a
+power failure, someone on site presses the power button as instructed by phone.
+"AC Power Recovery = On" in the BIOS ensures the server starts by itself once
+mains power returns.
+
+** Assembly Note
+Connect the JetKVM to a USB port that stays powered while the server is off
+(check the BIOS setting "ErP" = disabled), and label the HDMI port used.
 
 * Network Card: Intel X710-DA2 (2x SFP+)
 - *Part Number:* X710DA2
@@ -131,6 +201,10 @@ Two SFP+ ports for DAC connections to the switch: near-zero power draw, no heat,
 minimal latency. The Intel X710 chipset guarantees first-class Linux/NixOS support,
 hardware offloading, and full PXE boot capability for thin client deployment.
 
+** Assembly Note
+Install in the first PCIe x16 slot (PCIe 4.0, attached to the CPU). The GT 730
+sits in an x1 slot, so the X710 gets its full bandwidth.
+
 * Network: 10G SFP+ DAC Twinax Cable
 - *Unit Price:* approx. 15.00 €
 - *Quantity:* 1 (plus as needed for switch uplink)
@@ -141,7 +215,7 @@ KISS principle. A passive DAC cable is the simplest, most stable, most cost-effe
 
 * CPU: AMD Ryzen 9 5950X (16C/32T)
 - *Part Number:* 100-100000059WOF
-- *Unit Price:* 360.00 €
+- *Unit Price:* 338.00 € (Geizhals, 2026-12-18)
 - *Quantity:* 1
 
 ** Why this part?
@@ -155,8 +229,9 @@ desktop sessions plus all network services simultaneously. The CPU is configured
 UPS and power grid — performance remains far more than sufficient at this limit.
 
 ** Alternatives
-- AMD Ryzen 7 PRO 4750G (integrated GPU, fewer threads)
-- AMD Ryzen 9 3900X (previous generation, lower efficiency)
+- AMD Ryzen 9 5900X (12C/24T): new it now costs more than the 5950X (~445 €),
+  used ~235–300 €. Roughly 25–30 % less multi-core performance in Eco-Mode.
+- AMD Ryzen 7 PRO 4750G / 5750G (integrated GPU, ECC, but only 8 cores)
 
 * Cooling: Noctua NH-U12S redux
 - *Part Number:* NH-U12S redux
@@ -186,8 +261,10 @@ further by matching fan speed to actual thermal load.
 ** Alternatives
 Arctic P12/P14 PWM (cheaper, but lower expected bearing life under high dust load)
 
-* RAM: 32GB DDR4-3200 ECC UDIMM (×2, 64 GB total)
-- *Unit Price:* approx. 190.00 € (market price)
+* RAM: 32GB DDR4 ECC UDIMM (×2, 64 GB total)
+- *Reference:* Samsung M391A4G43AB1-CVF (32 GB, DDR4-2933, 2Rx8, ECC UDIMM),
+  eBay item 257900658584, "new bulk"
+- *Unit Price:* approx. 246.05 € (price for 2 units, 2026-12-18)
 - *Quantity:* 2 (initial); expandable to 4 × 32 GB = 128 GB
 
 ** Why this part?
@@ -196,12 +273,15 @@ memory integrity; silent RAM errors without ECC can lead to data corruption that
 itself cannot detect or prevent.
 
 64 GB in Phase 1 comfortably runs 20 RDP desktop sessions plus all container
-services. By using 32 GB modules in Phase 1 rather than 4 × 16 GB, all RAM slots
+services. By using 32 GB modules in Phase 1 rather than 4 × 16 GB, two RAM slots
 remain free for a straightforward Phase 2 expansion to 128 GB — without discarding
 any existing modules.
 
 Procurement is manufacturer-agnostic: Samsung, Hynix, Micron, Kingston — any module
-meeting JEDEC DDR4-3200 ECC UDIMM specification is acceptable.
+meeting JEDEC DDR4-2933 or DDR4-3200 ECC UDIMM specification is acceptable
+(registered RDIMM does not fit). Prices rose sharply in 2025/26: new modules
+cost ~400 € per 32 GB at retail (Geizhals), new-bulk offers on eBay ~250 €.
+Non-ECC DDR4 is hardly cheaper, so ECC costs practically no premium.
 
 * Storage Tier 1 (System + Critical Data): Samsung SM883 480GB × 3
 - *Part Number:* MZ7KH480HAHQ-00005
@@ -249,6 +329,27 @@ Integrated microphone for video conferences.
 ** Alternatives
 Logitech C270 (720p, lower cost)
 
+* Remote Power: Shelly Plus Plug UK (×2)
+- *Unit Price:* approx. 22.06 € (Geizhals, 2026-12-18)
+- *Quantity:* 2
+
+** Why this part?
+UK plug (BS 1363, Type G), as used in Tanzania. A Wi-Fi smart plug with a local
+HTTP API that works without any cloud account. One plug sits between the UPS and
+the server: if the server hangs and nobody is on site, it can be power-cycled from
+Germany over WireGuard. With "AC Power Recovery = On" in the BIOS, the server boots
+by itself once power returns. The second plug serves the switch or router, or is
+a spare.
+
+This only works as long as the network (MikroTik hAP ax3 and its Wi-Fi) is still
+up. It is a last resort: a hard power cut skips the clean ZFS shutdown. The normal
+route remains the JetKVM console, or someone on site pressing the power button.
+
+** Assembly Note
+Join the plugs to a separate management Wi-Fi, give them fixed IP addresses, and
+disable the cloud connection. Set the power-on default to "on" so the server never
+stays dark after a power failure.
+
 * Audio: Edifier R1280DB Active Speakers (Pair)
 - *Part Number:* R1280DB
 - *Unit Price:* approx. 130.00 €
@@ -267,16 +368,6 @@ Speakers are wall-mounted at a non-intrusive height (carpentry task on-site).
 ** Alternatives
 Edifier R1700DB (higher power output, higher cost)
 
-* Audio: USB to TOSLINK Converter
-- *Reference:* Cubilux USB-A to TOSLINK or equivalent
-- *Unit Price:* approx. 20.00 €
-- *Quantity:* 1
-
-** Why this part?
-The ASRock Rack motherboard has no optical output. This USB dongle is recognised as
-a standard audio device under NixOS (plug and play) and passes the signal bit-perfect
-to the optical cable.
-
 * Cable: Optical Audio Cable (Toslink), 10m
 - *Unit Price:* approx. 12.00 €
 - *Quantity:* 1
@@ -284,6 +375,8 @@ to the optical cable.
 ** Why this part?
 Fibre optic cable for interference-free audio transmission over 10 metres.
 Unlike copper, it can be routed parallel to 230V mains cables without inducing noise.
+It plugs directly into the optical S/PDIF output on the motherboard's back panel,
+so no USB-to-TOSLINK converter is needed.
 
 ** Assembly Note
 Do not kink. Minimum bend radius ≥ 3 cm (use a soda can as a guide).

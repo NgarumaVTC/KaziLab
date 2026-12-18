@@ -443,7 +443,7 @@ For each HP ProDesk / Dell OptiPlex thin client:
 - [ ] ZFS snapshot schedule active (=zfs list -t snapshot=)
 - [ ] NUT shuts down cleanly on battery test (=upsmon -c fsd= to simulate)
 - [ ] WireGuard tunnel survives a cellular reconnect
-- [ ] IPMI accessible from Germany via VPN
+- [ ] JetKVM console reachable from Germany via VPN, BIOS setup can be entered remotely
 - [ ] Kiwix serving offline Wikipedia on =172.20.90.22=
 - [ ] ClassMaterial folder: teachers can write, students read-only
 - [ ] DropBox folder: students can write, cannot read or delete
