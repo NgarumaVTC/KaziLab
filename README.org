@@ -36,7 +36,7 @@ similar constraints.
 | Zero Waste       | Refurbished enterprise hardware. 10-year target lifespan.             |
 | Zero Downtime    | ZFS mirror + UPS + WireGuard remote access from anywhere in the world |
 | Open Source Only | NixOS + MikroTik RouterOS. No vendor lock-in, ever.                   |
-| Financially Sane | ~3,600 EUR total. 120 students. Works out at ~30 EUR per student.     |
+| Financially Sane | ~4,700 EUR total. 120 students. Works out at ~39 EUR per student.     |
 
 * Architecture at a Glance
 
@@ -62,7 +62,7 @@ similar constraints.
   │  Shared /nix/store + /home via NFS              │
   └────────────────────────────────────────────────┘
         |
-  20 × Thin Clients  (HP ProDesk / Dell OptiPlex)
+  20 × Thin Clients  (11 × Fujitsu Futro S720 + existing HP ProDesk / Dell OptiPlex)
   NixOS diskless netboot via iPXE → XFCE4 desktop locally
   tmpfs root, NFS /nix/store. Reboot = factory fresh.
 #+END_EXAMPLE
@@ -87,20 +87,21 @@ similar constraints.
 
 * Budget Summary
 
-Full hardware budget: *~3,630 EUR* for a lab serving 120 students.
+Full hardware budget: *~4,700 EUR* for a lab serving 120 students.
 
 | Category                               | Cost (EUR) |
 |----------------------------------------+------------|
-| Server (CPU/MB/RAM/cooling)            |      1,071 |
-| Graphics & remote access (KVM, Shelly) |        184 |
-| Storage (ZFS mirror)                   |        610 |
-| Power (UPS/PSU/Strip)                  |        523 |
-| Networking                             |        328 |
-| Peripherals & Cables                   |        523 |
-| Audio / Video                          |        219 |
+| Server (CPU/MB/RAM/cooling)            |      1,125 |
+| Graphics & remote access (KVM, Shelly) |        364 |
+| Storage (ZFS mirror)                   |      1,020 |
+| Power (UPS/PSU/Strip)                  |        537 |
+| Networking                             |        343 |
+| Peripherals & Cables                   |        541 |
+| Audio / Video                          |        191 |
 | Local Assembly & Case                  |        170 |
+| Thin clients (Futro PSU, cords, RAM)   |        412 |
 |----------------------------------------+------------|
-| *Total*                                |    *3,628* |
+| *Total*                                |    *4,702* |
 
 Full breakdown with sourcing notes: [[file:hardware.org]]
 

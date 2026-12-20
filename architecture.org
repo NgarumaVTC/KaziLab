@@ -61,7 +61,8 @@ Pools split by data criticality:
   - =/home= read-write (student homes from the =homes= pool)
 - Teacher writes to =/media/ClassMaterial= happen directly on mgmt1; on thin clients the directory is currently not exposed (students don't see class material yet — open item)
 
-* Thin Clients (20x Refurbished Business PCs / e.g. HP ProDesk or Dell OptiPlex Micro)
+* Thin Clients (20 seats: 11 × Fujitsu Futro S720 + existing HP ProDesk / Dell OptiPlex)
+- Futro S720 is the main client type (fanless, ~11 W, 8 GB RAM); details in =hardware.org=
 - Diskless, booting via iPXE (kernel + initrd from web01 over HTTP)
 - NixOS netboot: tmpfs root + NFS-mounted /nix/store + NFS-mounted /home
 - Local XFCE4 desktop with locally-installed Firefox-ESR, LibreOffice, VLC, GIMP, etc.

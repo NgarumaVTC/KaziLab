@@ -4,6 +4,58 @@
 #+OPTIONS: toc:2
 #+LANGUAGE: en
 
+* Phase 0: Customs and Import (Tanzania)
+
+Status 2026-12-20: research only, nothing confirmed with TRA yet. Verify
+every figure below with the school and TRA before shipping.
+
+** 0.1 Why the traveller allowance does not cover this
+- Tanzania applies the EAC Customs Management Act. Personal effects in
+  *accompanied* baggage are duty-free only in quantities the customs officer
+  considers reasonable for personal use; the allowance does not apply to
+  unaccompanied baggage.
+- The money limit is unclear. Secondary sources quote USD 500, ~USD 800
+  (TZS 1.84 m) or USD 1,500 per adult; TRA's own pages give no figure.
+- The lab hardware (~4,290 EUR, see =hardware.org= BOM) is clearly not
+  personal effects: a server, a 24-port switch, 22 keyboards.
+
+** 0.2 Expected charges without an exemption
+- Import duty under the EAC Common External Tariff: 0 % / 10 % / 25 %.
+  Computers, network equipment and parts (HS 8471, 8473, 8517) are
+  probably 0 % (ITA goods); cables, speakers, power strips may be 10–25 %.
+  *Unverified.*
+- VAT 18 % on customs value plus duty, plus small fees. This is the real
+  cost driver: roughly 800 EUR on the full BOM.
+
+** 0.3 Preferred route: exemption for a registered educational institution
+- [ ] Confirm the school is a registered educational institution (registration number)
+- [ ] Ask TRA (via the school or a local partner) whether ICT equipment for a
+      school lab qualifies for exemption, and under which provision
+- [ ] School or partner applies to the Commissioner for Customs and Excise
+      *before* the goods arrive; keep the exemption letter
+- [ ] Decide on a clearing agent (usually required for exempt consignments)
+- [ ] Alternative if no exemption: budget for VAT + duty in the BOM
+
+** 0.4 Paperwork to carry or ship with the goods
+- [ ] Invoices for all new parts (Geizhals/eBay orders)
+- [ ] Used and donated parts listed at realistic current value (no "0 EUR")
+- [ ] Donation letter: donor → school, listing all items
+- [ ] Packing list with serial numbers (server parts, SSDs, JetKVM, switch,
+      wAP ac, power adapters); also serves as the asset inventory
+- [ ] Copy of the school's registration and of the TRA exemption letter
+
+** 0.5 Do not
+- Do not declare the lab hardware as personal baggage and hope. Depending on
+  the officer, this ends in duty at 25 % or goods held until clarified.
+
+Sources (checked 2026-12-20):
+- [[https://www.tra.go.tz/page/returning-resident][TRA – Returning residents]]
+- [[https://www.tra.go.tz/images/uploads/pages/TAXES_AND_DUTIES_AT_A_GLANCE_2025_2026.pdf][TRA – Taxes and Duties at a Glance 2025/2026]]
+- [[https://www.mof.go.tz/uploads/documents/en-1636186185-Exemption%20Schedule.pdf][MoF – Exemption Schedule]]
+- [[https://www.trade.gov/country-commercial-guides/tanzania-customs-regulations][trade.gov – Tanzania Customs Regulations]]
+- [[https://d10.dlca.logcluster.org/node/5405][Logistics Cluster – Duties and Tax Exemption]]
+- [[https://taxsummaries.pwc.com/Tanzania/Corporate/Other-taxes][PwC – Tanzania Other taxes]]
+
 * Phase 1: Network Foundation (MikroTik hAP ax3)
 
 ** 1.1 Basic Configuration
@@ -418,8 +470,10 @@ open item.)
 * Phase 7: Thin Client Preparation
 
 ** 7.1 Physical Hardening
-For each HP ProDesk / Dell OptiPlex thin client:
-- [ ] Remove hard drive (no local state — boot is network-only)
+For each Futro S720 (main type) and each remaining HP ProDesk / Dell OptiPlex:
+- [ ] Futro: fit the 8 GB SO-DIMM (if less installed), connect the 19 V PSU with UK cord
+- [ ] Futro: remove the mSATA module if present (no local state)
+- [ ] ProDesk/OptiPlex: remove hard drive (no local state — boot is network-only)
 - [ ] Block unused USB ports with silicon dust caps
 - [ ] Install DisplayPort to HDMI cable (1m, no extensions)
 - [ ] Add strain relief (zip tie) to power and display cables
@@ -427,6 +481,9 @@ For each HP ProDesk / Dell OptiPlex thin client:
 
 ** 7.2 BIOS Configuration
 - [ ] Set Network Boot (PXE) as the first and only boot device
+- [ ] Futro S720: confirm on the first unit that the BIOS offers network boot
+      for the Realtek NIC; note the BIOS menu path here
+- [ ] Power on after AC loss: "Always On" (clients come back after a power cut)
 - [ ] Disable USB boot
 - [ ] Set a BIOS password (prevents students from changing boot order)
 
@@ -444,6 +501,8 @@ For each HP ProDesk / Dell OptiPlex thin client:
 - [ ] NUT shuts down cleanly on battery test (=upsmon -c fsd= to simulate)
 - [ ] WireGuard tunnel survives a cellular reconnect
 - [ ] JetKVM console reachable from Germany via VPN, BIOS setup can be entered remotely
+- [ ] JetKVM ATX: power on, clean shutdown, forced off and reset work from the web UI
+- [ ] JetKVM Mini on the test student PC shows the BIOS and the iPXE boot
 - [ ] Kiwix serving offline Wikipedia on =172.20.90.22=
 - [ ] ClassMaterial folder: teachers can write, students read-only
 - [ ] DropBox folder: students can write, cannot read or delete

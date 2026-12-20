@@ -24,6 +24,8 @@
 - 2 GB RAM per machine; mechanical 240 GB HDDs
 - Network cards present but not connected
 - Monitors ~15", HDMI inputs but wired via analog VGA
+- Added 2026-12: 11 × Fujitsu Futro S720 thin clients (donated), brought to Ngaruma
+  without power supplies; they become the base of the new diskless lab
 - Operating systems: Windows 7 and Windows 10 (unlicensed, unpatched, heavily infected)
 - "Networking": USB flash drives carried by hand between machines
 - Internet: LTE/5G via Airtel router — available but not distributed to students
@@ -72,8 +74,8 @@ on-site technical capacity is not feasible.
 - *10-year target lifespan:* Hardware choices, component quality, and maintenance
   design are all optimised for longevity over flash.
 - *Remote maintainability:* The entire system — including the server console down
-  to BIOS level via an IP-KVM — is accessible via WireGuard VPN from Germany. Only
-  pressing the power button needs a person on site, guided by phone.
+  to BIOS level via an IP-KVM — is accessible via WireGuard VPN from Germany. The
+  IP-KVM's ATX extension also presses the power and reset buttons remotely.
 
 ** What Changes for Students
 
@@ -93,8 +95,7 @@ on-site technical capacity is not feasible.
 - Class materials distributed via shared read-only folder; assignments collected
   via write-only drop-box. No USB drives needed.
 - In an emergency, the admin in Germany can diagnose and repair remotely via VPN —
-  even if the OS has crashed (IP-KVM console access; a hard reset needs someone on
-  site to press the power button).
+  even if the OS has crashed (IP-KVM console access and power control).
 
 * Procurement Strategy
 

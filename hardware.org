@@ -1,46 +1,65 @@
 #+TITLE: KaziLab — Hardware & Bill of Materials
 #+AUTHOR: Axel Ramge
-#+DATE: 2026-12-18
+#+DATE: 2026-12-20
 #+OPTIONS: toc:2
 #+LANGUAGE: en
 
 * Bill of Materials
 
 #+CAPTION: Bill of Materials (BOM)
-| No. | Description                                         | Qty | Unit Price |   Total |
-|-----+-----------------------------------------------------+-----+------------+---------|
-|   1 | ATX Midi-Tower Case (incl. local assembly)          |   1 |     170.00 |  170.00 |
-|   2 | APC Smart-UPS 750VA (Line-Interactive)              |   1 |     400.00 |  400.00 |
-|   3 | Surge Protector Power Strip (Brennenstuhl/APC)      |   1 |      40.00 |   40.00 |
-|   4 | Seasonic Focus GX 750W ATX 3.1                      |   1 |      83.19 |   83.19 |
-|   5 | ASUS ROG Strix B550-A Gaming                        |   1 |     106.00 |  106.00 |
-|   6 | AMD Ryzen 9 5950X                                   |   1 |     338.00 |  338.00 |
-|   7 | Noctua NH-U12S redux CPU Cooler                     |   1 |      54.60 |   54.60 |
-|   8 | Noctua PWM Case Fan (120/140mm)                     |   4 |      20.00 |   80.00 |
-|   9 | UDIMM 32GB DDR4 ECC unbuffered                      |   2 |     246.05 |  492.10 |
-|  10 | Samsung SM883 480GB Datacenter SSD                  |   3 |     110.00 |  330.00 |
-|  11 | Samsung 870 EVO 2TB SATA SSD                        |   2 |     140.00 |  280.00 |
-|  12 | Intel X710-DA2 LAN Adapter (2x SFP+)                |   1 |     173.00 |  173.00 |
-|  13 | 10G SFP+ DAC Cable, Twinax                          |   1 |      15.00 |   15.00 |
-|  14 | ASUS GT730-4H-SL-2GD5 (passive, PCIe x1)            |   1 |     100.00 |  100.00 |
-|  15 | JetKVM mini (IP-KVM)                                |   1 |      40.00 |   40.00 |
-|  16 | Shelly Plus Plug UK (smart plug, Wi-Fi)             |   2 |      22.06 |   44.12 |
-|  17 | Logitech HD Pro C920 Webcam                         |   1 |      49.99 |   49.99 |
-|  18 | Edifier R1280DB Speakers (Pair)                     |   1 |     130.00 |  130.00 |
-|  19 | Optical Digital Audio Cable (Toslink) 10m           |   1 |      12.00 |   12.00 |
-|  20 | Copper Speaker Cable 2.5 mm² (per meter)            |  18 |       1.50 |   27.00 |
-|  21 | MikroTik hAP ax3 (Existing Stock)                   |   1 |       0.00 |    0.00 |
-|  22 | MikroTik CRS326-24G-2S+RM Switch                    |   1 |     140.00 |  140.00 |
-|  23 | Network Cables (Custom made / Existing Stock)       |  25 |       0.00 |    0.00 |
-|  24 | StarTech 7-Port Industrial USB 3.0 Hub              |   1 |      82.40 |   82.40 |
-|  25 | Logitech K120 Keyboard US Layout                    |  22 |       8.85 |  194.70 |
-|  26 | Logitech B100 Optical Mouse USB                     |  25 |       3.56 |   89.00 |
-|  27 | DisplayPort to HDMI Adapter Cable 1m                |  22 |       6.00 |  132.00 |
-|  28 | Sacrificial USB-A 3.0 Extension Cable (15-30cm)     |   7 |       3.00 |   21.00 |
-|  29 | USB Silicon Dust Caps (Set)                         |   1 |       4.29 |    4.29 |
-|-----+-----------------------------------------------------+-----+------------+---------|
-|     | *Total (EUR)*                                       |     |            | 3628.39 |
+| No. | Description                                      | Qty | Unit Price |   Total | Geizhals |     eBay |       Date | Links        |
+|-----+--------------------------------------------------+-----+------------+---------+----------+----------+------------+--------------|
+|   1 | ATX Midi-Tower Case (incl. local assembly)       |   1 |     170.00 |  170.00 |          |          |      local |              |
+|   2 | APC Smart-UPS 750VA (Line-Interactive)           |   1 |     400.00 |  400.00 |          |          |      local |              |
+|   3 | Surge Protector Power Strip (UK plug)            |   1 |      40.00 |   40.00 |          |          |            |              |
+|   4 | Seasonic Focus GX 750W ATX 3.1                   |   1 |      96.90 |   96.90 |    96.90 |          | 2026-12-20 | [[https://geizhals.de/a3317239.html][GH]]           |
+|   5 | ASUS ROG Strix B550-A Gaming                     |   1 |     106.00 |  106.00 |   106.00 |   157.99 | 2026-12-20 | [[https://geizhals.de/a2336593.html][GH]] [[https://www.ebay.de/itm/840044409287][eBay]]      |
+|   6 | AMD Ryzen 9 5950X                                |   1 |     338.38 |  338.38 |   338.38 |   368.90 | 2026-12-20 | [[https://geizhals.de/a2392527.html][GH]] [[https://www.ebay.de/itm/136477618858][eBay]]      |
+|   7 | Noctua NH-U12S redux CPU Cooler                  |   1 |      54.90 |   54.90 |    54.90 |          | 2026-12-20 | [[https://geizhals.de/a2499785.html][GH]]           |
+|   8 | Noctua NF-A14 PWM Case Fan 140mm                 |   4 |      26.85 |  107.40 |    26.85 |          | 2026-12-20 | [[https://geizhals.de/a943849.html][GH]]           |
+|   9 | UDIMM 32GB DDR4 ECC unbuffered (eBay new bulk)   |   2 |     259.00 |  518.00 |   721.39 |   259.00 | 2026-12-20 | [[https://geizhals.de/a3452708.html][GH]] [[https://www.ebay.de/itm/257900658584][eBay]]      |
+|  10 | Samsung SM883 480GB Datacenter SSD (used)        |   3 |     119.99 |  359.97 |        — | 119.99 u | 2026-12-20 | [[https://geizhals.de/a1843329.html][GH]] [[https://www.ebay.de/itm/407374836745][eBay]]      |
+|  11 | Samsung 870 EVO 2TB SATA SSD                     |   2 |     330.00 |  660.00 |   459.99 |   330.00 | 2026-12-20 | [[https://geizhals.de/a2458802.html][GH]] [[https://www.ebay.de/itm/168926632943][eBay]]      |
+|  12 | Intel X710-DA2 LAN Adapter (2x SFP+)             |   1 |     148.90 |  148.90 |   148.90 |  66.00 u | 2026-12-20 | [[https://geizhals.de/a1163659.html][GH]] [[https://www.ebay.de/itm/318467624259][eBay]]      |
+|  13 | 10G SFP+ DAC Cable, Twinax 1m                    |   1 |      17.58 |   17.58 |    17.58 |          | 2026-12-20 | [[https://geizhals.de/a2517944.html][GH]]           |
+|  14 | ASUS GT730-4H-SL-2GD5 (passive, PCIe x1)         |   1 |      80.00 |   80.00 |    91.79 |    80.00 | 2026-12-20 | [[https://geizhals.de/a2613886.html][GH]] [[https://www.ebay.de/itm/227669041551][eBay]]      |
+|  15 | JetKVM (IP-KVM, server mkuu1)                    |   1 |     119.00 |  119.00 |   129.00 |   169.95 | 2026-12-20 | [[https://www.welectron.com/BuildJet-JetKVM_1][Welectron]] [[https://geizhals.de/a3801988.html][GH]] |
+|  16 | JetKVM ATX Extension Board (power control)       |   1 |      24.90 |   24.90 |          |          | 2026-12-20 | [[https://www.welectron.com/JetKVM-ATX-Extension-Board_1][Welectron]]    |
+|  17 | JetKVM Mini (IP-KVM, one student PC)             |   1 |      40.00 |   40.00 |          |          |            |              |
+|  18 | Shelly Plus Plug UK (smart plug, Wi-Fi)          |   2 |      50.00 |  100.00 |          |    50.00 | 2026-12-20 | [[https://www.ebay.de/itm/147504419411][eBay]]         |
+|  19 | Logitech HD Pro C920 Webcam                      |   1 |      56.99 |   56.99 |    56.99 |          | 2026-12-20 | [[https://geizhals.de/a732329.html][GH]]           |
+|  20 | Edifier R1280DB Speakers (Pair)                  |   1 |      99.99 |   99.99 |    99.99 |          | 2026-12-20 | [[https://geizhals.de/a1575175.html][GH]]           |
+|  21 | Optical Digital Audio Cable (Toslink) 10m        |   1 |       6.77 |    6.77 |     6.77 |          | 2026-12-20 | [[https://geizhals.de/a1345003.html][GH]]           |
+|  22 | Copper Speaker Cable 2.5 mm² (per meter)         |  18 |       1.50 |   27.00 |          |          |            |              |
+|  23 | MikroTik hAP ax3 (Existing Stock)                |   1 |       0.00 |    0.00 |          |          |            |              |
+|  24 | MikroTik wAP ac Outdoor AP (Existing Stock)      |   1 |       0.00 |    0.00 |          |          |            |              |
+|  25 | MikroTik CRS326-24G-2S+RM Switch                 |   1 |     176.05 |  176.05 |   176.05 |          | 2026-12-20 | [[https://geizhals.de/a1677295.html][GH]]           |
+|  26 | Network Cables (Custom made / Existing Stock)    |  25 |       0.00 |    0.00 |          |          |            |              |
+|  27 | StarTech 7-Port Industrial USB 3.0 Hub           |   1 |      72.00 |   72.00 |    72.00 |          | 2026-12-20 | [[https://geizhals.de/a1255108.html][GH]]           |
+|  28 | Logitech K120 Keyboard US Layout                 |  22 |       9.68 |  212.96 |     9.68 |          | 2026-12-20 | [[https://geizhals.de/a548252.html][GH]]           |
+|  29 | Logitech B100 Optical Mouse USB                  |  25 |       3.72 |   93.00 |     3.72 |          | 2026-12-20 | [[https://geizhals.de/a891120.html][GH]]           |
+|  30 | DisplayPort to HDMI Adapter Cable 1m (generic)   |  23 |       6.00 |  138.00 |    16.26 |          |            | [[https://geizhals.de/a658748.html][GH]]           |
+|  31 | Sacrificial USB-A 3.0 Extension Cable (15-30cm)  |   7 |       3.00 |   21.00 |     5.30 |          |            | [[https://geizhals.de/a720038.html][GH]]           |
+|  32 | USB Silicon Dust Caps (Set)                      |   1 |       4.29 |    4.29 |          |          |            |              |
+|  33 | Fujitsu Futro S720 thin client (donated, on site) |  11 |       0.00 |    0.00 |          |          |            |              |
+|  34 | Fujitsu 65W 19V 3.42A PSU 5.5x2.5 (used, Futro)  |  12 |      13.99 |  167.88 |          |  13.99 u | 2026-12-20 | [[https://www.ebay.de/itm/127613256452][eBay]]         |
+|  35 | Power cord UK BS1363 to IEC C5, 1m               |  12 |       1.10 |   13.20 |          |     1.10 | 2026-12-20 | [[https://www.ebay.de/itm/366747368781][eBay]]         |
+|  36 | SO-DIMM 8GB DDR3L PC3L-12800S (Futro, used)      |  11 |      20.99 |  230.89 |          |  20.99 u | 2026-12-20 | [[https://www.ebay.de/itm/820480855821][eBay]]         |
+|-----+--------------------------------------------------+-----+------------+---------+----------+----------+------------+--------------|
+|     | *Total (EUR)*                                    |     |            | 4701.95 |          |          |            |              |
 #+TBLFM: $5=$3*$4;%.2f::@>$5=vsum(@2..@-1);%.2f
+
+Unit Price is the price budgeted: the cheapest new offer (Geizhals or eBay),
+or the used offer where the item is planned as used (marked "u" in the eBay
+column). Geizhals and eBay columns show the lowest price found on the date
+given, in EUR incl. VAT, shipping not included. Geizhals wishlist with all
+items bought new in Germany: "Tanzania2027" (private).
+Items without a date were not checked online (local procurement, existing
+stock, or generic parts). The DP-to-HDMI and USB extension cables stay at the
+generic budget; the Geizhals column shows the DeLOCK fallback. Rows 34–36
+(PSUs, UK cords, RAM for the Futro S720) carry shipping on top: about 6 EUR,
+3 EUR and 0 EUR per order. The prices in
+the item sections below come from earlier research; the BOM is authoritative.
 
 * Case: ATX Midi-Tower (Local Procurement)
 - *Part Number:* Generic (local procurement on-site)
@@ -134,8 +153,9 @@ The original plan used the ASRock Rack X570D4U with an onboard BMC. By December
 2026 AM4 server boards had become rare (used X570D4U-2L2T ~395 €, B550D4U-2T new
 ~540 € or grey imports from China). AM5 boards with BMC exist, but DDR5 ECC UDIMM
 cost about five times as much as DDR4 ECC (~1,340 € per 32 GB). Out-of-band
-access is now covered by an IP-KVM (see below). Powering on a dead machine needs
-someone on site to press the button, guided by phone.
+access is now covered by an IP-KVM (see below). Power on, shutdown and reset go
+through the IP-KVM's ATX Extension Board, which is wired to the front-panel
+header.
 
 ** Known open points
 - ECC must be verified after assembly: =dmesg | grep -i edac= shows the
@@ -166,30 +186,115 @@ console.
 Prefer a card with UEFI GOP support. Older x1 cards (GT 605, Matrox G550,
 probably GT 630) only have a legacy VBIOS and need CSM in the board BIOS;
 otherwise the screen stays black until Linux starts. That is an avoidable trap
-when someone on site has to reboot the machine.
+when the machine is rebooted remotely and the BIOS screen is needed.
 
 ** Alternatives
 Fujitsu GeForce GT 630 2 GB PCIe x1 (S26361-D2422, ~35 €, check UEFI support)
 
-* Remote Console: JetKVM mini (IP-KVM)
-- *Unit Price:* approx. 40.00 €
-- *Quantity:* 1
+* Remote Console: JetKVM with ATX Extension Board (mkuu1)
+- *Unit Price:* JetKVM approx. 119.00 € (Welectron, 2026-12-20); ATX Extension
+  Board 24.90 € (Welectron, out of stock on 2026-12-20; further resellers are
+  listed on jetkvm.com)
+- *Quantity:* 1 each
 
 ** Why this part?
 Replaces the BMC of a server board. The KVM takes the HDMI signal from the GT 730
 and presents itself to the server as a USB keyboard and mouse. Over WireGuard this
 gives full console access from Germany, including the BIOS setup and the boot
-menu (e.g. to select a recovery USB stick). The open-source firmware fits the
-project's "no vendor lock-in" principle.
+menu (e.g. to select a recovery USB stick or a mounted ISO). The open-source
+firmware fits the project's "no vendor lock-in" principle.
 
-What it does not do: power the server on or off. For a hard reset or after a
-power failure, someone on site presses the power button as instructed by phone.
-"AC Power Recovery = On" in the BIOS ensures the server starts by itself once
-mains power returns.
+The ATX Extension Board adds what the console alone cannot do: pressing the
+power and reset buttons. It sits between the case's front-panel cable and the
+motherboard's front-panel header, with two headers per signal: one for the KVM,
+one for the case buttons, which keep working. From Germany the server can then be
+switched on, shut down cleanly (short press, ACPI shutdown, ZFS exports
+properly) or forced off (long press), without anyone on site and without cutting
+mains power. "AC Power Recovery = On" in the BIOS still ensures the server starts
+by itself once mains power returns.
+
+** Why not the JetKVM Mini?
+The JetKVM Mini (~40 €, ESP32-P4, on sale since autumn 2026) would be enough for
+the picture: 1080p30 or 720p60, virtual media via microSD. But it has no RJ-12
+extension port, and JetKVM states on the ATX board's page: "Not compatible with
+JetKVM Mini. […] USB versions for the Mini come in a later release." No date is
+given. Remote power control is the reason to pay ~100 € more. The original
+JetKVM also has the longer track record (Linux-based firmware, shipping since
+2025). A Mini is used for one student PC instead (see below).
 
 ** Assembly Note
-Connect the JetKVM to a USB port that stays powered while the server is off
-(check the BIOS setting "ErP" = disabled), and label the HDMI port used.
+- HDMI from the GT 730 to the JetKVM (mini-HDMI input on the JetKVM; check that
+  a matching cable is in the box). Label the HDMI port used.
+- USB-C from the JetKVM to a server USB port that stays powered while the server
+  is off (BIOS setting "ErP" = disabled). Alternatively, power the JetKVM through
+  the ATX board's USB-C input from a separate 5 V supply behind the UPS.
+- RJ-12 cable from the JetKVM to the ATX board, ribbon cable from the board to
+  the motherboard's front-panel header, case cable to the board's second header.
+  Follow the pin assignment in the ASUS manual (PWR_SW, RESET_SW, PLED).
+- Test before shipping: power on, clean shutdown, forced off and reset from the
+  JetKVM web UI.
+
+* Thin Clients: Fujitsu Futro S720 (already on site)
+- *Quantity:* 11, donated, already in Ngaruma (2026-12), delivered without power supplies
+- *Unit Price:* 0 € (donation); PSU, UK cord and RAM: BOM rows 34–36
+- Together with the existing HP ProDesk / Dell OptiPlex PCs they make up the 20
+  seats. The Futros are the base of the new lab; the old PCs fill the rest.
+
+** Why this part?
+Fanless, small, about 11 W in use and 6 W idle (an old ProDesk draws 30–40 W).
+Eleven Futros draw less than two ProDesk PCs, which matters on UPS and
+generator power. Gigabit Ethernet (Realtek RTL8111, supported by iPXE). No
+moving parts, no local disk needed.
+
+** Key data (third-party source, check on the first unit)
+| Item       | Value                                                 |
+|------------+-------------------------------------------------------|
+| CPU        | AMD GX-217GA (2 × 1.65 GHz) or GX-222GC (2 × 2.2 GHz) |
+| RAM        | 1 × DDR3 SO-DIMM, max 8 GB (8 GB PC3L 2Rx8 tested)    |
+| Storage    | mSATA slot (not used: diskless)                       |
+| Video      | DVI-I + DisplayPort, no HDMI                          |
+| Network    | 1 GbE Realtek RTL8111; network boot to be tested      |
+| Power      | 19–20 V, ≥ 2 A, barrel 5.5 × 2.5 mm, centre positive  |
+| Power draw | off 1 W, idle 6 W, in use 11 W                        |
+
+** Power supply
+Any Fujitsu 19 V supply with 5.5 × 2.5 mm plug fits: the label asks for 2 A,
+so 40 W, 65 W (3.42 A) and 80 W (4.22 A, e.g. ADP-80SB B) all work. Budget:
+used original Fujitsu 65 W units, 11 + 1 spare. No cheap clones: they fail
+first under heat and bad mains. Measure the plug of one supply on hand before
+ordering; some Fujitsu supplies use 5.5 × 1.7 mm. Check the mains inlet of
+the bought supplies (C5 "clover leaf" assumed) and order UK cords to match.
+
+** RAM
+Shipped with 2 or 4 GB. A diskless NixOS desktop with Firefox needs more,
+because there is no swap disk: tmpfs root and page cache share the RAM.
+Budget one 8 GB PC3L module per Futro; drop the row if the units already
+have 8 GB.
+
+** Limits
+Two slow cores. Office, programming lessons and normal websites are fine;
+heavy websites and HD video are sluggish, especially on the GX-217GA.
+
+* Remote Console: JetKVM Mini (one student PC)
+- *Unit Price:* approx. 40.00 € (list price 39 $; EU price and availability to be
+  checked)
+- *Quantity:* 1
+
+** Why this part?
+Lets the admin in Germany see and operate one thin client exactly as a student
+does: BIOS, iPXE boot, NFS root, XFCE login, sssd. Problems on diskless clients
+often happen before the system is reachable over the network, so SSH does not
+help there. Here the picture and a keyboard are enough; no power control is
+needed. A hung client can be restarted with Ctrl+Alt+Del over the KVM or woken
+by Wake-on-LAN.
+
+** Assembly Note
+Put the Mini on a Futro S720 (the main client type). The Futro has DVI-I and
+DisplayPort: the KVM gets the DisplayPort via the extra DP-to-HDMI cable in the
+BOM, the monitor goes to DVI-I. Check that the BIOS screen appears on the
+DisplayPort; if it appears only on DVI-I, swap the two. Power comes
+from a USB port of the PC. The Mini has 100 Mbit Ethernet, which is enough; patch
+its switch port into the management VLAN, not the student VLAN.
 
 * Network Card: Intel X710-DA2 (2x SFP+)
 - *Part Number:* X710DA2
@@ -315,6 +420,86 @@ weekly off-site backup rotation to USB drives.
 ** Alternatives
 Crucial MX500 2TB
 
+** Re-evaluation 2026-12: which drives for the student pool?
+*Status: proposal, not yet decided.* The BOM still lists the 870 EVO at the old
+price.
+
+SSD prices almost tripled between September 2025 and December 2026 (ComputerBase,
+15.12.2026: +184 % on average; e.g. Samsung 990 PRO 2 TB 146 € → 430 €). The
+140 € per 870 EVO in the BOM dates from before that. The 110 € for the SM883 in
+tier 1 should be checked as well. TrendForce expects NAND contract prices to fall
+by only 0–5 % in Q1/Q2 2027, so waiting barely pays off.
+
+The documents also disagree: architecture.org plans the student data as a
+separate pool =homes= on one NVMe (a mirror later), while this file and
+implementation.org use two 870 EVO in =tank=. This re-evaluation should settle
+both.
+
+*** Workload
+120 home directories, up to 20 users at the same time, exported via NFS to
+diskless clients. Firefox, LibreOffice and the desktop write many small files
+with fsync (e.g. the SQLite databases in the Firefox profile). NFS turns these
+into synchronous writes, and ZFS commits them through the ZIL. How responsive the
+desktops feel therefore depends on sync write latency, not on GB/s. Each client
+has 1 GbE, the server 10 GbE (~1.2 GB/s): a SATA mirror reads at about that
+rate, so NVMe throughput cannot reach the clients.
+
+*** Comparison
+Prices checked on 2026-12-20: NVMe from ComputerBase (15.12.2026), SATA on
+Geizhals (new) and eBay.de (lowest asking price, EU sellers; "u" = used).
+
+| Property              | a) New NVMe (consumer)     | b) New SATA                     | c) Used enterprise SATA       |
+|-----------------------+----------------------------+---------------------------------+-------------------------------|
+| Examples              | Samsung 990 PRO / WD       | Samsung 870 EVO 2 TB (consumer) | Samsung PM883, Intel D3-S4610 |
+|                       | SN850X / 990 EVO Plus 2 TB | Samsung PM893 1.92 TB (DC)      | 1.92 TB                       |
+| Price per drive       | 349–439 € (ComputerBase)   | 870 EVO 459.99 € (Geizhals),    | PM883 259.90–369 € u,         |
+|                       |                            | 330 € (eBay new)                | S4610 355–411 € u (eBay)      |
+|                       |                            | PM893 1,266.97 € (Geizhals)     |                               |
+| Power-loss protection | no                         | 870 EVO no, PM893 yes           | yes                           |
+| Rated endurance       | 1,200 TBW                  | 870 EVO 1,200 TBW,              | PM883 1.3 DWPD, S4610 3 DWPD  |
+|                       |                            | PM893 ~1 DWPD (check)           | (minus the part already used) |
+| Sequential            | 5–7 GB/s                   | ~0.55 GB/s                      | ~0.55 GB/s                    |
+| Random 4k read (QD32) | >1,000k IOPS               | ~95k IOPS                       | ~95k IOPS                     |
+| Sync writes (fsync)   | each flush must reach      | 870 EVO slow,                   | fast: the capacitors let the  |
+|                       | NAND, slow                 | PM893 fast                      | drive acknowledge from cache  |
+| Temperature           | controller 60–80 °C under  | 2.5", ~35–45 °C, uncritical     | as b)                         |
+|                       | load, throttles; needs     |                                 |                               |
+|                       | heatsink and airflow       |                                 |                               |
+| Slots                 | both M.2 (M.2_2 via the    | 2 of 6 SATA                     | 2 + 1 hot spare of 6 SATA     |
+|                       | chipset)                   |                                 |                               |
+| Risks                 | heat in a hot room         | 870 EVO: early firmware         | unknown history, OEM firmware |
+|                       |                            | SVT01B6Q had failures, check    | (Dell/HPE) not updatable,     |
+|                       |                            | for SVT02B6Q or newer           | 2018/19 generation            |
+| Cost of a pair        | ~700–880 €                 | 870 EVO 660–920 €,              | ~520–740 €                    |
+|                       |                            | PM893 ~2,530 €                  | (+260–370 € for a hot spare)  |
+
+*** Assessment
+- *Reliability:* Power loss is mostly covered by the UPS and NUT. Power-loss
+  protection still matters, for two reasons: the Shelly hard cut and a failing
+  UPS battery, and above all the sync writes over NFS. Temperature favours SATA.
+  Endurance is not a problem with any option: even 100 GB written per day is only
+  ~365 TB in 10 years.
+- *Speed:* NVMe is about ten times faster on paper, but the 10 GbE link and
+  NFS cap that. The noticeable difference is fsync latency, and a drive with
+  power-loss protection wins there, whatever the interface.
+- *Price:* A used pair costs about as much as a new pair of 870 EVO and brings
+  power-loss protection. New datacenter drives (PM893 at ~1,267 €) are out of
+  reach. Beware of very cheap "new" consumer SSDs on eBay: check the seller and
+  the serial number with Samsung Magician; counterfeits exist.
+
+*** Recommendation
+Option c): used 1.92 TB enterprise SATA SSDs with power-loss protection
+(Samsung PM883/PM893 or Intel D3-S4610), only from sellers who show SMART data
+(power-on hours, wear level, at least 90 % life left). Two form the mirror; a
+third, if the budget allows, sits in the sixth SATA port as a ZFS hot spare. The drives are the same
+generation as the SM883 in tier 1 and are treated as wear parts: when the hot
+spare steps in, a replacement is ordered.
+
+Fallback: option b) with two new 870 EVO (no power-loss protection, but
+new with warranty). The PM893 new is no longer affordable. Not recommended: option a), because its speed cannot reach
+the clients over NFS, it runs hot, it costs the most and it has no power-loss
+protection.
+
 * Video: Logitech HD Pro C920 Webcam
 - *Part Number:* 960-001055
 - *Unit Price:* 49.99 €
@@ -343,7 +528,9 @@ a spare.
 
 This only works as long as the network (MikroTik hAP ax3 and its Wi-Fi) is still
 up. It is a last resort: a hard power cut skips the clean ZFS shutdown. The normal
-route remains the JetKVM console, or someone on site pressing the power button.
+route is the JetKVM with its ATX board (clean shutdown via the power button); the
+Shelly is for the case where the JetKVM itself does not respond. Cutting the
+server's power also restarts a JetKVM that is powered from the server's USB.
 
 ** Assembly Note
 Join the plugs to a separate management Wi-Fi, give them fixed IP addresses, and
@@ -408,6 +595,28 @@ Higher CPU reserves handle the full firewall + QoS ruleset without throttling.
 ** Alternatives
 MikroTik hEX S (no Wi-Fi)
 
+* Network: MikroTik wAP ac (Outdoor Access Point)
+- *Part Number:* RBwAPG-5HacD2HnD
+- *Unit Price:* 0.00 € (existing stock, brought from Germany)
+- *Quantity:* 1
+
+** Why this part?
+A weatherproof dual-band access point (2.4 GHz and 5 GHz, 802.11ac) for wall or
+pole mounting. It is powered over the Ethernet cable (PoE injector in the box)
+and extends Wi-Fi to the outdoor area. It runs RouterOS like the rest of the
+network. Which SSIDs and VLANs it carries is still to be defined in network.org.
+
+** Configuration Note
+The wAP ac uses RouterOS's older =wireless= driver; the hAP ax3 uses the newer
+=wifi= package. As far as known, one CAPsMAN cannot manage both, so the wAP ac is
+configured on its own: a bridge with VLAN filtering and the same SSIDs and VLAN
+IDs as the hAP ax3. Verify this before relying on it.
+
+** Assembly Note
+Use outdoor-rated (UV-resistant) cable with a drip loop below the connector, and
+ground the AP. An Ethernet surge protector where the cable enters the building
+protects the switch from lightning-induced spikes.
+
 * Network: MikroTik CRS326-24G-2S+RM Switch
 - *Part Number:* CRS326-24G-2S+RM
 - *Unit Price:* approx. 140.00 €
@@ -470,13 +679,13 @@ pure consumable — buy 25, replace without ceremony when cables break.
 ** Alternatives
 Microsoft Optical Mouse
 
-* Cable: DisplayPort to HDMI (1m, Unidirectional), ×22
+* Cable: DisplayPort to HDMI (1m, Unidirectional), ×23
 - *Unit Price:* approx. 6.00 €
-- *Quantity:* 22
+- *Quantity:* 23 (22 for the monitors, 1 for the JetKVM Mini)
 
 ** Why this part?
-Converts the digital DisplayPort output of the HP ProDesk machines to HDMI for
-the monitors — eliminating VGA blur entirely. Procurement strategy: brand-agnostic
+Converts the digital DisplayPort output of the Futro S720 and the HP ProDesk
+machines to HDMI for the monitors — eliminating VGA blur entirely. Procurement strategy: brand-agnostic
 bulk purchase at lowest unit price. 1 m length is mandatory to keep cables short,
 prevent cable clutter under desks, and reduce trampling risk.
 
