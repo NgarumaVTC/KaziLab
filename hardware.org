@@ -101,6 +101,61 @@ APC Smart-UPS is specified as the lead brand for best Linux/NUT compatibility.
 Line-Interactive, minimum 750VA, AVR, and a physical communication port (USB or
 RJ45) for OS shutdown signal. Acceptable alternatives: CyberPower, Eaton.
 
+** Alternative: donated APC Back-UPS 1400 (BX1400U-GR)
+An APC Back-UPS 1400 (BX1400U-GR, built 2019, serial 4B1910…) is available in
+Germany for free. It would replace the Smart-UPS in row 2 and save about 400 €.
+
+| Property       | BX1400U-GR                                              |
+|----------------+---------------------------------------------------------|
+| Topology       | Line-interactive with AVR                               |
+| Rating         | 1400 VA / 700 W, 220–240 V, 6.1 A                       |
+| Communication  | USB (PowerChute), NUT driver =usbhid-ups=               |
+| Outlets        | 4 × Schuko (CEE 7/3); input cord fixed, Schuko plug     |
+| Waveform       | Stepped approximation to sine on battery                |
+| Battery        | APC RBC113: 24 V, 7.0 Ah, lead-acid (2 × 12 V blocks)   |
+| RBC113 size    | 152 × 133 × 102 mm, 6.8 kg                              |
+| Status         | Discontinued 2024 (successor BX1600MI-GR)               |
+
+It meets the purchasing spec above (line-interactive, ≥ 750 VA, AVR, USB). It
+reports less data over NUT than a Smart-UPS and has no switchable outlet groups.
+Whether the quarterly battery self-test can be started over NUT is still to be
+tested.
+
+*** Batteries
+The old battery is dead (the "Replace Battery" LED is on, and it dates from
+2019), and lead-acid batteries cannot travel by air. Ship the UPS without its
+battery and buy two 12 V blocks locally:
+
+- Two 12 V / 7 Ah (or 9 Ah) sealed VRLA/AGM blocks, standard size about
+  151 × 65 × 94 mm, wired in series. 9 Ah blocks of the same size give a little
+  more runtime. Before buying, check the terminal type of the old blocks
+  (F1 4.8 mm or F2 6.3 mm Faston).
+- Keep the old RBC113 pack and take it apart: its bridge cable and frame are
+  reused to build the new pair into a cartridge.
+- Price in Tanzania (Jiji listings, 2026-12): Ritar 12 V / 7 Ah about
+  45,000–55,000 TSh each, 12 V / 9 Ah about 77,000 TSh. For comparison in Germany:
+  original APCRBC113 61–131 €, third-party RBC113 pack about 48 €, single 12 V /
+  9 Ah blocks 19–36 €.
+- Motorcycle batteries are a fallback only: sealed AGM types alone (never
+  flooded ones in the closed case). They are usually wider than the slot, so they
+  sit outside the case on short, heavy cables with crimped lugs.
+
+*** Before shipping
+- Load test with the Seasonic Focus GX (active PFC): run the server under load,
+  pull the UPS mains plug, and check that the PSU rides through the switchover
+  on stepped-sine output.
+- Clean the unit (heavily dusty).
+- Remove the battery cartridge.
+
+*** Plug consequences (Schuko vs. UK BS1363)
+- Input: a fused Schuko-to-UK adapter for the wall socket.
+- Server: a Schuko-to-IEC C13 cord.
+- The Shelly Plus Plug UK (row 18) does not fit the Schuko outlets. Between the
+  UPS and the server, use a Shelly Plug S (Schuko version) instead.
+
+Sources: [[https://www.se.com/de/de/product/BX1400U-GR/apc-backups-1400-va-230-v-avr-schukoausg%C3%A4nge-batterie-24v-wird-ersetzt-durch-bx1600migr][se.com BX1400U-GR]], [[https://www.se.com/de/de/product/APCRBC113/][se.com APCRBC113]] (datasheet), [[https://www.ebay.de/itm/222555143939][eBay RBC113 for BX1400U-GR]],
+[[https://www.guenstiger.de/Produkt/APC/Ersatzbatterie_APCRBC113.html][guenstiger.de APCRBC113]], [[https://jiji.co.tz/297-12v-battery][Jiji Tanzania 12 V batteries]].
+
 * Power: Surge Protector Power Strip
 - *Reference:* Brennenstuhl Premium-Protect-Line or APC SurgeArrest
 - *Unit Price:* approx. 40.00 €
